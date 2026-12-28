@@ -1,0 +1,20 @@
+{
+  "name": "rabbitmq_json_sender",
+  "package": "rabbitmq-json-sender",
+  "version": "1.0.0",
+  "title": "مكتبة rabbitmq_json_sender للغة APL",
+  "description": "مكتبة rabbitmq_json_sender للغة APL. كلمات عربية للغة APL تلف حزمة rabbitmq_json_sender.",
+  "entry": "rabbitmq_json_sender_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rabbitmq-json-sender"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rabbitmq_json_sender"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rabbitmq_json_sender"
+}
