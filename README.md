@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة rabbitmq_json_sender للغة APL
 
 مكتبة rabbitmq_json_sender للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rabbitmq_json_sender`.
